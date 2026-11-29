@@ -104,6 +104,8 @@ section {
 
 .staff-cards {
   display: flex;
+  overflow-x: scroll;
+  
 }
 
 .menu-cards {
@@ -111,15 +113,17 @@ section {
   flex-direction: column;
   max-width: 35em;
   margin: auto;
+  align-items: center;
 }
 
 /*Formatting cards for each menu item and also staff members*/
 
 .card {
+  flex: 1;
+  width: 350px;
   border: 1px black solid;
   text-align:center;
   margin:5px;
-  flex: 1;
 }
 
 .card h2, h3, h4 {
@@ -131,7 +135,7 @@ section {
 
 .card img {
   max-width: 200px;
-}
+  padding-inline: 20px;}
 
 /*styles for the input form on the "contact us" page*/
 
