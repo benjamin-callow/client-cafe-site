@@ -114,21 +114,20 @@ td {
 }
 
 .menu-cards {
-  display: flex;
-  flex-direction: column;
-  max-width: 35em;
-  margin: auto;
-  align-items: center;
+  display: grid;
+  grid-template-columns: auto auto auto;
+  overflow-x: scroll;
 }
 
 /*Formatting cards for each menu item and also staff members*/
 
 .card {
   flex: 1;
-  width: 350px;
+  width: 300px;
   border: 1px black solid;
   text-align:center;
   margin:5px;
+  padding-inline: 3px;
 }
 
 .card h2, h3, h4 {
